@@ -1,0 +1,12 @@
+# Ignore compiled Java classes
+bin/
+*.class
+
+# Ignore build artifacts
+out/
+
+# Ignore JDBC driver jars if placed in lib folder
+lib/*.jar
+
+# VS Code settings
+.vscode/
